@@ -3,5 +3,5 @@ import mongoose from "mongoose";
     todo : {type:String, require:true , unique:true}
  })
 
- const todoCollection=mongoose.model("todos",todoSchema)
- export default todoCollection;
+ const todoCollections=mongoose.model("todos",todoSchema)
+ export default todoCollections;
